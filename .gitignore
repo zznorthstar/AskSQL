@@ -1,0 +1,17 @@
+# Never commit your real business data
+my_data.py
+
+# Never commit your API key
+.env
+
+# The generated database (built locally from either my_data.py or sample_data.py)
+unitup.db
+
+# Python junk
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS junk
+.DS_Store
